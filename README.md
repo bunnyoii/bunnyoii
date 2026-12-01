@@ -6,9 +6,9 @@
 </h1>
 
 > [!TIP]
-> ⏳ Year Progress [ ▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▁▁▁ ] 91.30 %
+> ⏳ Year Progress [ ▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▁▁▁ ] 91.67 %
 >
-> ⏰ Updated on Mon, 30 Nov 2026 05:51:22 GMT
+> ⏰ Updated on Tue, 01 Dec 2026 13:54:59 GMT
 
 ### 👨‍💻 *[About Me](https://bunnyoii.github.io)*
 
